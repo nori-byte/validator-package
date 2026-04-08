@@ -1,0 +1,21 @@
+{
+  "name": "nori-byte/validator",
+  "description": "Custom validation package with extendable rules",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "nori-byte",
+      "email": "kulmanakovap@gmail.com"
+    }
+  ],
+  "minimum-stability": "dev",
+  "require": {
+    "php": "^7.4 | ^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "ValidatorPackage\\": "src/"
+    }
+  }
+}
